@@ -1,0 +1,292 @@
+{
+ "at": "2026-12-17T03:31:41.520Z",
+ "base": "https://wulinjun007.github.io/sidebiz-27-chrome-desk-widgets/",
+ "pass": 31,
+ "total": 31,
+ "axeViolations": 0,
+ "overflow390": 0,
+ "exportAll6Ms": 1230,
+ "files": [
+  {
+   "name": "desk27-ice-2560x1440.png",
+   "w": 2560,
+   "h": 1440,
+   "want": "2560x1440",
+   "kb": 3159
+  },
+  {
+   "name": "desk27-ice-3840x2160.png",
+   "w": 3840,
+   "h": 2160,
+   "want": "3840x2160",
+   "kb": 6662
+  },
+  {
+   "name": "desk27-ice-2560x1600.png",
+   "w": 2560,
+   "h": 1600,
+   "want": "2560x1600",
+   "kb": 3614
+  },
+  {
+   "name": "desk27-ice-3440x1440.png",
+   "w": 3440,
+   "h": 1440,
+   "want": "3440x1440",
+   "kb": 3443
+  },
+  {
+   "name": "desk27-ice-1179x2556.png",
+   "w": 1179,
+   "h": 2556,
+   "want": "1179x2556",
+   "kb": 2152
+  },
+  {
+   "name": "desk27-ice-1920x1080.png",
+   "w": 1920,
+   "h": 1080,
+   "want": "1920x1080",
+   "kb": 1832
+  }
+ ],
+ "ua": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/160.0.0.0 Safari/537.36",
+ "results": [
+  {
+   "name": "首页 200",
+   "pass": true,
+   "info": 200
+  },
+  {
+   "name": "控件数 = PARAMS 数（11）",
+   "pass": true,
+   "info": null
+  },
+  {
+   "name": "预览画布有内容",
+   "pass": true,
+   "info": null
+  },
+  {
+   "name": "默认刷新是每分钟",
+   "pass": true,
+   "info": null
+  },
+  {
+   "name": "换主题：参数、本地存储、强调色同步",
+   "pass": true,
+   "info": {
+    "p": {
+     "theme": 1,
+     "clock24": true,
+     "showSeconds": false,
+     "focusMin": 25,
+     "breakMin": 5,
+     "pixelDensity": 40,
+     "city": "上海",
+     "todos": "交付壁纸 4K 版;回复两条咨询;整理 Figma 组件",
+     "countdownLabel": "作品集截止",
+     "countdownDate": "2027-01-15",
+     "accent": "#007f8c"
+    },
+    "ls": {
+     "theme": 1,
+     "clock24": true,
+     "showSeconds": false,
+     "focusMin": 25,
+     "breakMin": 5,
+     "pixelDensity": 40,
+     "city": "上海",
+     "todos": "交付壁纸 4K 版;回复两条咨询;整理 Figma 组件",
+     "countdownLabel": "作品集截止",
+     "countdownDate": "2027-01-15",
+     "accent": "#007f8c"
+    },
+    "acc": "#007f8c"
+   }
+  },
+  {
+   "name": "专注时长 50 → 番茄钟 50:00",
+   "pass": true,
+   "info": "已暂停 · 专注 50:00"
+  },
+  {
+   "name": "开始后时间在走、刷新切到每秒",
+   "pass": true,
+   "info": "进行中 · 专注 49:59"
+  },
+  {
+   "name": "开始按钮 aria-pressed=true",
+   "pass": true,
+   "info": null
+  },
+  {
+   "name": "暂停后不走",
+   "pass": true,
+   "info": "已暂停 · 专注 49:59"
+  },
+  {
+   "name": "跳过 → 休息",
+   "pass": true,
+   "info": null
+  },
+  {
+   "name": "重置 → 专注 50:00",
+   "pass": true,
+   "info": null
+  },
+  {
+   "name": "待办超 5 条只画 5 条",
+   "pass": true,
+   "info": null
+  },
+  {
+   "name": "非法日期不报错",
+   "pass": true,
+   "info": []
+  },
+  {
+   "name": "6 张 PNG 尺寸都对",
+   "pass": true,
+   "info": [
+    {
+     "name": "desk27-ice-2560x1440.png",
+     "w": 2560,
+     "h": 1440,
+     "want": "2560x1440",
+     "kb": 3159
+    },
+    {
+     "name": "desk27-ice-3840x2160.png",
+     "w": 3840,
+     "h": 2160,
+     "want": "3840x2160",
+     "kb": 6662
+    },
+    {
+     "name": "desk27-ice-2560x1600.png",
+     "w": 2560,
+     "h": 1600,
+     "want": "2560x1600",
+     "kb": 3614
+    },
+    {
+     "name": "desk27-ice-3440x1440.png",
+     "w": 3440,
+     "h": 1440,
+     "want": "3440x1440",
+     "kb": 3443
+    },
+    {
+     "name": "desk27-ice-1179x2556.png",
+     "w": 1179,
+     "h": 2556,
+     "want": "1179x2556",
+     "kb": 2152
+    },
+    {
+     "name": "desk27-ice-1920x1080.png",
+     "w": 1920,
+     "h": 1080,
+     "want": "1920x1080",
+     "kb": 1832
+    }
+   ]
+  },
+  {
+   "name": "文件名带主题和尺寸",
+   "pass": true,
+   "info": [
+    "desk27-ice-2560x1440.png",
+    "desk27-ice-3840x2160.png",
+    "desk27-ice-2560x1600.png",
+    "desk27-ice-3440x1440.png",
+    "desk27-ice-1179x2556.png",
+    "desk27-ice-1920x1080.png"
+   ]
+  },
+  {
+   "name": "默认只导出背景；勾选“组件也画进 PNG”后文件名带 widgets，左上角像素不同",
+   "pass": true,
+   "info": null
+  },
+  {
+   "name": "点击文件名真的下载到 PNG（文件头 89504e47）",
+   "pass": true,
+   "info": "89504e470d0a1a0a"
+  },
+  {
+   "name": "导出的 LivelyProperties.json 带当前值",
+   "pass": true,
+   "info": {
+    "theme": 1,
+    "focus": 50
+   }
+  },
+  {
+   "name": "隐藏的空下载链接在生成前不可见",
+   "pass": true,
+   "info": null
+  },
+  {
+   "name": "文件可访问 templates/web-widget/index.html",
+   "pass": true,
+   "info": 200
+  },
+  {
+   "name": "文件可访问 templates/uebersicht/desk27-pomodoro.jsx",
+   "pass": true,
+   "info": 200
+  },
+  {
+   "name": "文件可访问 templates/scriptable/desk27-countdown.js",
+   "pass": true,
+   "info": 200
+  },
+  {
+   "name": "文件可访问 report.md",
+   "pass": true,
+   "info": 200
+  },
+  {
+   "name": "文件可访问 diagrams/flow-3branch.svg",
+   "pass": true,
+   "info": 200
+  },
+  {
+   "name": "文件可访问 diagrams/repo-01.svg",
+   "pass": true,
+   "info": 200
+  },
+  {
+   "name": "页面上标了 AI 生成（3 处）",
+   "pass": true,
+   "info": null
+  },
+  {
+   "name": "#verify 是最后一节",
+   "pass": true,
+   "info": null
+  },
+  {
+   "name": "axe 0 违规",
+   "pass": true,
+   "info": []
+  },
+  {
+   "name": "390px 宽度没有横向溢出",
+   "pass": true,
+   "info": 0
+  },
+  {
+   "name": "390px 下没有元素超出视口（表格和代码块在自己的滚动框里）",
+   "pass": true,
+   "info": []
+  },
+  {
+   "name": "没有页面报错",
+   "pass": true,
+   "info": []
+  }
+ ]
+}

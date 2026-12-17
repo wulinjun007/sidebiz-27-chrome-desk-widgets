@@ -315,6 +315,7 @@ cd trials && node t3_uebersicht.mjs   # 本机已跑的替代验证
 | t4 Scriptable 模板：替身 API | 7/7 | trials/t4_result.json |
 | t5 导出对照：原生 Canvas 6 种分辨率 vs html-to-image | 12/12 | trials/t5_result.json |
 | t6 页面：预览器交互、导出、axe、390px 不溢出 | 31/31 | trials/t6_result.json |
+| t6（线上 GitHub Pages） | 31/31 | trials/t6_live_result.json |
 
 刷新策略：
 
