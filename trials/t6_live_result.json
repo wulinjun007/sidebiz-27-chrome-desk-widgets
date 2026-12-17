@@ -1,56 +1,56 @@
 {
- "at": "2026-12-17T03:31:41.520Z",
+ "at": "2026-12-17T16:27:50.052Z",
  "base": "https://wulinjun007.github.io/sidebiz-27-chrome-desk-widgets/",
  "pass": 31,
  "total": 31,
  "axeViolations": 0,
  "overflow390": 0,
- "exportAll6Ms": 1230,
+ "exportAll6Ms": 530,
  "files": [
-  {
-   "name": "desk27-ice-2560x1440.png",
-   "w": 2560,
-   "h": 1440,
-   "want": "2560x1440",
-   "kb": 3159
-  },
-  {
-   "name": "desk27-ice-3840x2160.png",
-   "w": 3840,
-   "h": 2160,
-   "want": "3840x2160",
-   "kb": 6662
-  },
-  {
-   "name": "desk27-ice-2560x1600.png",
-   "w": 2560,
-   "h": 1600,
-   "want": "2560x1600",
-   "kb": 3614
-  },
-  {
-   "name": "desk27-ice-3440x1440.png",
-   "w": 3440,
-   "h": 1440,
-   "want": "3440x1440",
-   "kb": 3443
-  },
   {
    "name": "desk27-ice-1179x2556.png",
    "w": 1179,
    "h": 2556,
    "want": "1179x2556",
-   "kb": 2152
+   "kb": 1834
   },
   {
    "name": "desk27-ice-1920x1080.png",
    "w": 1920,
    "h": 1080,
    "want": "1920x1080",
-   "kb": 1832
+   "kb": 1606
+  },
+  {
+   "name": "desk27-ice-3840x2160.png",
+   "w": 3840,
+   "h": 2160,
+   "want": "3840x2160",
+   "kb": 5718
+  },
+  {
+   "name": "desk27-ice-2560x1600.png",
+   "w": 2560,
+   "h": 1600,
+   "want": "2560x1600",
+   "kb": 3114
+  },
+  {
+   "name": "desk27-ice-3440x1440.png",
+   "w": 3440,
+   "h": 1440,
+   "want": "3440x1440",
+   "kb": 2978
+  },
+  {
+   "name": "desk27-ice-2560x1440.png",
+   "w": 2560,
+   "h": 1440,
+   "want": "2560x1440",
+   "kb": 2726
   }
  ],
- "ua": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/160.0.0.0 Safari/537.36",
+ "ua": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/160.0.0.0 Safari/537.36",
  "results": [
   {
    "name": "首页 200",
@@ -150,46 +150,46 @@
    "pass": true,
    "info": [
     {
-     "name": "desk27-ice-2560x1440.png",
-     "w": 2560,
-     "h": 1440,
-     "want": "2560x1440",
-     "kb": 3159
-    },
-    {
-     "name": "desk27-ice-3840x2160.png",
-     "w": 3840,
-     "h": 2160,
-     "want": "3840x2160",
-     "kb": 6662
-    },
-    {
-     "name": "desk27-ice-2560x1600.png",
-     "w": 2560,
-     "h": 1600,
-     "want": "2560x1600",
-     "kb": 3614
-    },
-    {
-     "name": "desk27-ice-3440x1440.png",
-     "w": 3440,
-     "h": 1440,
-     "want": "3440x1440",
-     "kb": 3443
-    },
-    {
      "name": "desk27-ice-1179x2556.png",
      "w": 1179,
      "h": 2556,
      "want": "1179x2556",
-     "kb": 2152
+     "kb": 1834
     },
     {
      "name": "desk27-ice-1920x1080.png",
      "w": 1920,
      "h": 1080,
      "want": "1920x1080",
-     "kb": 1832
+     "kb": 1606
+    },
+    {
+     "name": "desk27-ice-3840x2160.png",
+     "w": 3840,
+     "h": 2160,
+     "want": "3840x2160",
+     "kb": 5718
+    },
+    {
+     "name": "desk27-ice-2560x1600.png",
+     "w": 2560,
+     "h": 1600,
+     "want": "2560x1600",
+     "kb": 3114
+    },
+    {
+     "name": "desk27-ice-3440x1440.png",
+     "w": 3440,
+     "h": 1440,
+     "want": "3440x1440",
+     "kb": 2978
+    },
+    {
+     "name": "desk27-ice-2560x1440.png",
+     "w": 2560,
+     "h": 1440,
+     "want": "2560x1440",
+     "kb": 2726
     }
    ]
   },
@@ -197,12 +197,12 @@
    "name": "文件名带主题和尺寸",
    "pass": true,
    "info": [
-    "desk27-ice-2560x1440.png",
+    "desk27-ice-1179x2556.png",
+    "desk27-ice-1920x1080.png",
     "desk27-ice-3840x2160.png",
     "desk27-ice-2560x1600.png",
     "desk27-ice-3440x1440.png",
-    "desk27-ice-1179x2556.png",
-    "desk27-ice-1920x1080.png"
+    "desk27-ice-2560x1440.png"
    ]
   },
   {
@@ -259,7 +259,7 @@
    "info": 200
   },
   {
-   "name": "页面上标了 AI 生成（3 处）",
+   "name": "页面图片全部是本地真实 Canvas 渲染图（media/，无 AI 标注）",
    "pass": true,
    "info": null
   },
