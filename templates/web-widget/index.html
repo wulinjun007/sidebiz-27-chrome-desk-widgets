@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Desk27 网页桌面组件</title>
+<style>html,body{margin:0;height:100%;overflow:hidden;background:#c9d0d4}canvas{display:block;width:100vw;height:100vh}
+#hint{position:fixed;right:12px;bottom:10px;font:12px system-ui,sans-serif;color:#55636b;opacity:.7}</style></head>
+<body><canvas id="c" aria-label="桌面组件：时钟、番茄钟、天气占位、倒计时、待办"></canvas><div id="hint">点番茄钟：开始/暂停 · 双击：重置</div>
+<script src="desk-core.js"></script>
+<script>
+/* 网页组件模板：浏览器、Lively Wallpaper（Windows，网页壁纸）、Plash（Mac，网址做壁纸）都按网页加载它。
+ * 参数来源优先级：Lively 的 livelyPropertyListener → URL 查询串 → 默认值。不联网、不读定位。 */
+(function(){
+  var C = window.DeskCore, cv = document.getElementById('c'), ctx = cv.getContext('2d');
+  var q = new URLSearchParams(location.search), init = {};
+  Object.keys(C.PARAMS).forEach(function(k){ if (q.has(k)) init[k] = q.get(k); });
+  var params = C.normalize(init), pomo = C.pomoCreate(params.focusMin, params.breakMin), last = Date.now(), timer = null;
+  window.__w = { draws: 0, get params(){ return params; }, get pomo(){ return pomo; } };
+  function size(){ var d = Math.min(window.devicePixelRatio || 1, 2); cv.width = Math.round(innerWidth * d); cv.height = Math.round(innerHeight * d); }
+  function draw(){
+    var t = Date.now(); pomo = C.pomoTick(pomo, t - last); last = t;
+    C.render(ctx, cv.width, cv.height, params, { now: new Date(), pomo: pomo, seed: 27 }); window.__w.draws++;
+    clearTimeout(timer); if (document.hidden) return;
+    var iv = C.refreshInterval(params, pomo.running); timer = setTimeout(draw, iv - (Date.now() % iv) + 5);
+  }
+  // Lively 文档：页面加载时对每个属性调用一次，之后用户每改一次调用一次
+  window.livelyPropertyListener = function(name, val){
+    var o = Object.assign({}, params); o[name] = val; var before = params.focusMin + '/' + params.breakMin; params = C.normalize(o);
+    if (before !== params.focusMin + '/' + params.breakMin && !pomo.running) pomo = C.pomoCreate(params.focusMin, params.breakMin);
+    draw();
+  };
+  function inPomo(e){ var L = C.layout(cv.width, cv.height).rects.pomo, d = cv.width / innerWidth, x = e.clientX * d, y = e.clientY * d; return x >= L.x && x <= L.x + L.w && y >= L.y && y <= L.y + L.h; }
+  cv.addEventListener('click', function(e){ if (inPomo(e)) { last = Date.now(); pomo = C.pomoToggle(pomo); draw(); } });
+  cv.addEventListener('dblclick', function(e){ if (inPomo(e)) { pomo = C.pomoCreate(params.focusMin, params.breakMin); draw(); } });
+  document.addEventListener('visibilitychange', function(){ if (document.hidden) clearTimeout(timer); else { last = Date.now(); draw(); } });
+  addEventListener('resize', function(){ size(); draw(); });
+  size(); draw();
+})();
+</script></body></html>

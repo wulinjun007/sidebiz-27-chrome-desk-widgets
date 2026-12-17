@@ -1,0 +1,191 @@
+{
+ "at": "2026-12-17T03:19:25.966Z",
+ "tag": "实测通过",
+ "htmlToImageVersion": "1.11.13",
+ "native": [
+  {
+   "w": 1920,
+   "h": 1080,
+   "outW": 1920,
+   "outH": 1080,
+   "kb": 1808,
+   "ms": 172
+  },
+  {
+   "w": 2560,
+   "h": 1440,
+   "outW": 2560,
+   "outH": 1440,
+   "kb": 3065,
+   "ms": 218
+  },
+  {
+   "w": 3840,
+   "h": 2160,
+   "outW": 3840,
+   "outH": 2160,
+   "kb": 6361,
+   "ms": 414
+  },
+  {
+   "w": 2560,
+   "h": 1600,
+   "outW": 2560,
+   "outH": 1600,
+   "kb": 3486,
+   "ms": 230
+  },
+  {
+   "w": 3440,
+   "h": 1440,
+   "outW": 3440,
+   "outH": 1440,
+   "kb": 3405,
+   "ms": 218
+  },
+  {
+   "w": 1179,
+   "h": 2556,
+   "outW": 1179,
+   "outH": 2556,
+   "kb": 2092,
+   "ms": 174
+  }
+ ],
+ "htmlToImage": {
+  "w": 3840,
+  "h": 2160,
+  "ms": 170,
+  "kb": 192
+ },
+ "blur": {
+  "screenshotStd": 3,
+  "htmlToImageStd": 0,
+  "htiKeepsBlur": true
+ },
+ "pass": 12,
+ "total": 12,
+ "results": [
+  {
+   "name": "原生导出尺寸正确 1920×1080",
+   "pass": true,
+   "info": {
+    "w": 1920,
+    "h": 1080,
+    "outW": 1920,
+    "outH": 1080,
+    "kb": 1808,
+    "ms": 172
+   }
+  },
+  {
+   "name": "原生导出尺寸正确 2560×1440",
+   "pass": true,
+   "info": {
+    "w": 2560,
+    "h": 1440,
+    "outW": 2560,
+    "outH": 1440,
+    "kb": 3065,
+    "ms": 218
+   }
+  },
+  {
+   "name": "原生导出尺寸正确 3840×2160",
+   "pass": true,
+   "info": {
+    "w": 3840,
+    "h": 2160,
+    "outW": 3840,
+    "outH": 2160,
+    "kb": 6361,
+    "ms": 414
+   }
+  },
+  {
+   "name": "原生导出尺寸正确 2560×1600",
+   "pass": true,
+   "info": {
+    "w": 2560,
+    "h": 1600,
+    "outW": 2560,
+    "outH": 1600,
+    "kb": 3486,
+    "ms": 230
+   }
+  },
+  {
+   "name": "原生导出尺寸正确 3440×1440",
+   "pass": true,
+   "info": {
+    "w": 3440,
+    "h": 1440,
+    "outW": 3440,
+    "outH": 1440,
+    "kb": 3405,
+    "ms": 218
+   }
+  },
+  {
+   "name": "原生导出尺寸正确 1179×2556",
+   "pass": true,
+   "info": {
+    "w": 1179,
+    "h": 2556,
+    "outW": 1179,
+    "outH": 2556,
+    "kb": 2092,
+    "ms": 174
+   }
+  },
+  {
+   "name": "4K 单张生成在 3 秒内（本机无头 Chromium）",
+   "pass": true,
+   "info": {
+    "w": 3840,
+    "h": 2160,
+    "outW": 3840,
+    "outH": 2160,
+    "kb": 6361,
+    "ms": 414
+   }
+  },
+  {
+   "name": "同参数同 seed 两次导出完全一致",
+   "pass": true,
+   "info": null
+  },
+  {
+   "name": "html-to-image 能导出 3840×2160",
+   "pass": true,
+   "info": {
+    "w": 3840,
+    "h": 2160,
+    "ms": 170,
+    "kb": 192
+   }
+  },
+  {
+   "name": "浏览器截图里磨砂区域条纹被模糊（标准差低）",
+   "pass": true,
+   "info": {
+    "screenshotStd": 3,
+    "htmlToImageStd": 0
+   }
+  },
+  {
+   "name": "html-to-image 是否保留 backdrop-filter 模糊（记录事实，不计通过与否）",
+   "pass": true,
+   "info": {
+    "screenshotStd": 3,
+    "htmlToImageStd": 0,
+    "htiKeepsBlur": true
+   }
+  },
+  {
+   "name": "没有页面报错",
+   "pass": true,
+   "info": []
+  }
+ ]
+}

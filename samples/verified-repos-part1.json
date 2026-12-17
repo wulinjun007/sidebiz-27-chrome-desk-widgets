@@ -1,0 +1,152 @@
+[
+ {
+  "fn": "lively-community/lively",
+  "stars": 20498,
+  "license": "GPL-3.0",
+  "lang": "C#",
+  "desc": "Free and open-source software that allows users to set animated desktop wallpapers and screensavers powered by WinUI 3.",
+  "sha": "bbffe03",
+  "date": "2026-12-02T10:32:33Z",
+  "msg": "README: make livelywallpaper.net more visible"
+ },
+ {
+  "fn": "felixhageloh/uebersicht",
+  "stars": 5034,
+  "license": "GPL-3.0",
+  "lang": "Objective-C",
+  "desc": "ˈyːbɐˌzɪçt",
+  "sha": "859a7d7",
+  "date": "2023-12-04T07:50:04Z",
+  "msg": "Fix Screen Handling on Sonoma"
+ },
+ {
+  "fn": "felixhageloh/uebersicht-widgets",
+  "stars": 389,
+  "license": null,
+  "lang": "CoffeeScript",
+  "desc": "A collection of community widgets for Übersicht",
+  "sha": "8dd6cbe",
+  "date": "2020-09-10T06:45:26Z",
+  "msg": "Add funding.yml"
+ },
+ {
+  "fn": "sindresorhus/Plash",
+  "stars": 4045,
+  "license": null,
+  "lang": null,
+  "desc": "Make any website your Mac desktop wallpaper",
+  "sha": "79728c9",
+  "date": "2025-10-29T07:16:39Z",
+  "msg": "Init"
+ },
+ {
+  "fn": "rainmeter/rainmeter",
+  "stars": 6236,
+  "license": "GPL-2.0",
+  "lang": "C++",
+  "desc": "Desktop customization tool for Windows",
+  "sha": "64994e8",
+  "date": "2026-12-16T20:07:59Z",
+  "msg": "Rainmeter: Stop opening Manage on relaunch"
+ },
+ {
+  "fn": "Almamu/linux-wallpaperengine",
+  "stars": 4799,
+  "license": "GPL-3.0",
+  "lang": "C++",
+  "desc": "Wallpaper Engine backgrounds for Linux!",
+  "sha": "a0ddce5",
+  "date": "2026-10-30T00:52:54Z",
+  "msg": "fix: stop leaking PulseAudio capture streams on sink/source events (#694)"
+ },
+ {
+  "fn": "t1m0thyj/WinDynamicDesktop",
+  "stars": 5079,
+  "license": "MPL-2.0",
+  "lang": "C#",
+  "desc": "Port of macOS Mojave Dynamic Desktop feature to Windows",
+  "sha": "04d5796",
+  "date": "2026-12-10T04:00:21Z",
+  "msg": "Merge pull request #734 from t1m0thyj/renovate/vstest-monorepo"
+ },
+ {
+  "fn": "mczachurski/wallpapper",
+  "stars": 3447,
+  "license": "MIT",
+  "lang": "Swift",
+  "desc": "Console application for creating dynamic wallpapers for macOS Mojave and newer",
+  "sha": "bedde1e",
+  "date": "2026-11-29T09:45:40Z",
+  "msg": "Merge pull request #86 from mczachurski/bugfix/fix-reported-issues"
+ },
+ {
+  "fn": "rlxone/Equinox",
+  "stars": 2202,
+  "license": "MIT",
+  "lang": "Swift",
+  "desc": "Create dynamic wallpapers for macOS.",
+  "sha": "5e4ba8f",
+  "date": "2026-09-25T14:38:45Z",
+  "msg": "Fix shared Equinox scheme and MapKit deprecation (#109)"
+ },
+ {
+  "fn": "dersvenhesse/awesome-scriptable",
+  "stars": 1682,
+  "license": "CC0-1.0",
+  "lang": null,
+  "desc": "A curated list of awesome Scriptable scripts and widgets.",
+  "sha": "f72dfbf",
+  "date": "2025-11-15T08:43:01Z",
+  "msg": "Add Toronto Bike Share widget (#37)"
+ },
+ {
+  "fn": "mzeryck/Weather-Cal",
+  "stars": 825,
+  "license": "MIT",
+  "lang": "JavaScript",
+  "desc": "Scriptable widget that lets you display, position, and format multiple elements, including dates and events",
+  "sha": "5a83840",
+  "date": "2023-01-20T20:37:46Z",
+  "msg": "Attempting to transition OpenWeather API (#179)"
+ },
+ {
+  "fn": "sadellie/sukko",
+  "stars": 198,
+  "license": "GPL-3.0",
+  "lang": "Kotlin",
+  "desc": "KWGT alternative to create custom Android widgets",
+  "sha": "8c359be",
+  "date": "2026-05-17T19:29:07Z",
+  "msg": "experimental 4"
+ },
+ {
+  "fn": "bubkoo/html-to-image",
+  "stars": 7281,
+  "license": "MIT",
+  "lang": "TypeScript",
+  "desc": "Generates an image from a DOM node using HTML5 canvas and SVG.",
+  "sha": "9f89ade",
+  "date": "2026-12-16T03:44:49Z",
+  "msg": "fix: preserve WebKit SVG scaling and picture compositing"
+ },
+ {
+  "fn": "niklasvh/html2canvas",
+  "stars": 31917,
+  "license": "MIT",
+  "lang": "TypeScript",
+  "desc": "Screenshots with JavaScript",
+  "sha": "6020386",
+  "date": "2022-01-22T16:27:44Z",
+  "msg": "examples: fix duplication (#2813)"
+ },
+ {
+  "fn": "glzr-io/zebar",
+  "stars": 3164,
+  "license": "GPL-3.0",
+  "lang": "Rust",
+  "desc": "Zebar is a tool for creating customizable and cross-platform taskbars, desktop widgets, and popups.",
+  "sha": "5f90d34",
+  "date": "2026-09-26T08:18:12Z",
+  "msg": "ci: fix compiler warnings and enforce autofixes (#281)"
+ }
+]

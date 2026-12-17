@@ -1,0 +1,56 @@
+{
+ "at": "2026-12-17T03:18:39.017Z",
+ "tag": "实测受限",
+ "note": "esbuild 编译 + react-dom/server 渲染；uebersicht 的 css 用替身；未在 macOS Übersicht 内运行",
+ "pass": 8,
+ "total": 8,
+ "results": [
+  {
+   "name": "导出 Übersicht 认的字段",
+   "pass": true,
+   "info": null
+  },
+  {
+   "name": "refreshFrequency = 1000",
+   "pass": true,
+   "info": null
+  },
+  {
+   "name": "command 只派发 TICK，不执行 shell",
+   "pass": true,
+   "info": null
+  },
+  {
+   "name": "开始后 1 分钟 → 24:00",
+   "pass": true,
+   "info": "24:00"
+  },
+  {
+   "name": "跨入休息 04:59",
+   "pass": true,
+   "info": {
+    "phase": "break",
+    "running": true,
+    "remainingMs": 299000,
+    "cycles": 1,
+    "last": 1800001501000,
+    "now": 1800001501000
+   }
+  },
+  {
+   "name": "暂停后不走",
+   "pass": true,
+   "info": null
+  },
+  {
+   "name": "重置回 25:00",
+   "pass": true,
+   "info": null
+  },
+  {
+   "name": "render 输出含 25:00 和两个按钮",
+   "pass": true,
+   "info": "<div class=\"c239\"><div><span class=\"c80\"></span>16:00 · 专注 第 1 轮</div><div class=\"c75\">25:00</div><button class=\"c150\">开始</button><button class=\"c150\">重置</butto"
+  }
+ ]
+}

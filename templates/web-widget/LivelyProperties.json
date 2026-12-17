@@ -1,0 +1,72 @@
+{
+  "theme": {
+    "type": "dropdown",
+    "text": "主题",
+    "value": 0,
+    "items": [
+      "银铬",
+      "冰青",
+      "品红像素",
+      "石墨夜"
+    ]
+  },
+  "clock24": {
+    "type": "checkbox",
+    "text": "24 小时制",
+    "value": true
+  },
+  "showSeconds": {
+    "type": "checkbox",
+    "text": "显示秒",
+    "value": false
+  },
+  "focusMin": {
+    "type": "slider",
+    "text": "专注时长（分钟）",
+    "min": 5,
+    "max": 90,
+    "step": 1,
+    "value": 25
+  },
+  "breakMin": {
+    "type": "slider",
+    "text": "休息时长（分钟）",
+    "min": 1,
+    "max": 30,
+    "step": 1,
+    "value": 5
+  },
+  "pixelDensity": {
+    "type": "slider",
+    "text": "像素点密度",
+    "min": 0,
+    "max": 100,
+    "step": 1,
+    "value": 40
+  },
+  "city": {
+    "type": "textbox",
+    "text": "天气卡城市（占位，不联网）",
+    "value": "上海"
+  },
+  "todos": {
+    "type": "textbox",
+    "text": "待办（用 ; 分隔，最多 5 条）",
+    "value": "交付壁纸 4K 版;回复两条咨询;整理 Figma 组件"
+  },
+  "countdownLabel": {
+    "type": "textbox",
+    "text": "倒计时名称",
+    "value": "作品集截止"
+  },
+  "countdownDate": {
+    "type": "textbox",
+    "text": "倒计时日期 YYYY-MM-DD",
+    "value": "2027-01-15"
+  },
+  "accent": {
+    "type": "color",
+    "text": "强调色",
+    "value": "#00b8c8"
+  }
+}

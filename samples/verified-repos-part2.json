@@ -1,0 +1,32 @@
+[
+ {
+  "fn": "elkowar/eww",
+  "stars": 12796,
+  "license": "MIT",
+  "lang": "Rust",
+  "desc": "ElKowars wacky widgets",
+  "sha": "48f5aa8",
+  "date": "2026-07-17T07:29:44Z",
+  "msg": "switch yolk link to website rather than git repo"
+ },
+ {
+  "fn": "brndnmtthws/conky",
+  "stars": 8587,
+  "license": "GPL-3.0",
+  "lang": "C++",
+  "desc": "Light-weight system monitor for X, Wayland, and other things, too",
+  "sha": "b0da527",
+  "date": "2026-12-12T19:19:27Z",
+  "msg": "chore: bump version to v1.27.3 (#2593)"
+ },
+ {
+  "fn": "jeffshee/hidamari",
+  "stars": 2170,
+  "license": "GPL-3.0",
+  "lang": "Python",
+  "desc": "Video wallpaper for Linux. Written in Python.",
+  "sha": "d3a22e3",
+  "date": "2026-07-09T17:55:21Z",
+  "msg": "Hidamari 3.7 (#260)"
+ }
+]

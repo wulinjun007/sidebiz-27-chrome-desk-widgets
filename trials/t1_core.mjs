@@ -1,0 +1,42 @@
+// t1_core.mjs — 核心逻辑单测（node）
+import { createRequire } from 'node:module'; import fs from 'node:fs';
+const require = createRequire(import.meta.url); const C = require('../lib/desk-core.js');
+const R = []; const ok = (name, cond, info) => R.push({ name, pass: !!cond, info: info ?? null });
+const d = new Date(2026, 11, 17, 9, 5, 7);
+ok('24 小时制', C.formatClock(d, true, false) === '09:05');
+ok('12 小时制带秒', C.formatClock(new Date(2026,11,17,0,5,7), false, true) === '12:05:07 AM');
+ok('12 小时制下午', C.formatClock(new Date(2026,11,17,13,0,0), false, false) === '1:00 PM');
+ok('日期', C.formatDate(d) === '12月17日 周四', C.formatDate(d));
+let p = C.pomoCreate(25, 5);
+ok('番茄钟初始 25:00', C.pomoLabel(p) === '25:00');
+ok('未开始时 tick 不走', C.pomoLabel(C.pomoTick(p, 60000)) === '25:00');
+p = C.pomoToggle(p); p = C.pomoTick(p, 60000);
+ok('走 1 分钟 → 24:00', C.pomoLabel(p) === '24:00');
+p = C.pomoTick(p, 24 * 60000 + 1000);
+ok('专注结束进入休息，跨界多出的 1 秒带过去', p.phase === 'break' && C.pomoLabel(p) === '04:59' && p.cycles === 1, C.pomoLabel(p));
+p = C.pomoTick(p, 5 * 60000);
+ok('休息结束回到专注', p.phase === 'focus' && p.cycles === 1, p);
+p = C.pomoTick(p, (25 + 5 + 25) * 60000);
+ok('后台挂起很久后一次补齐多轮', p.cycles === 3 && p.phase === 'break', p);
+ok('跳过', C.pomoSkip(C.pomoCreate(25,5)).phase === 'break');
+ok('重置', C.pomoLabel(C.pomoReset(p, 50, 10)) === '50:00');
+ok('进度 0..1', C.pomoProgress(C.pomoTick(C.pomoToggle(C.pomoCreate(10,2)), 5*60000)) === 0.5);
+ok('待办最多 5 条、支持中英文分号和换行', C.parseTodos('a;b；c\nd;e;f;; ').length === 5);
+ok('待办空', C.parseTodos('  ;; ').length === 0);
+ok('倒计时', C.countdownDays('2027-01-15', d) === 29, C.countdownDays('2027-01-15', d));
+ok('倒计时当天 0', C.countdownDays('2026-12-17', d) === 0);
+ok('倒计时过去为负', C.countdownDays('2026-12-01', d) === -16);
+ok('非法日期 null', C.countdownDays('2026-02-30', d) === null && C.countdownDays('明天', d) === null);
+const n = C.normalize({ focusMin: 999, breakMin: -3, theme: 9, accent: 'red', clock24: 'false', todos: 'x'.repeat(500) });
+ok('参数夹紧', n.focusMin === 90 && n.breakMin === 1 && n.theme === 0 && n.accent === '#00b8c8' && n.clock24 === false && n.todos.length === 120, n);
+ok('刷新：不显示秒且番茄钟停 → 60 秒', C.refreshInterval(C.normalize({}), false) === 60000);
+ok('刷新：显示秒 → 1 秒', C.refreshInterval(C.normalize({ showSeconds: true }), false) === 1000);
+ok('刷新：番茄钟在跑 → 1 秒', C.refreshInterval(C.normalize({}), true) === 1000);
+for (const r of C.RESOLUTIONS) { const b = C.layoutProblems(r.w, r.h); ok('布局不出界不重叠 ' + r.w + '×' + r.h, b.length === 0, b); }
+for (const [w,h] of [[1366,768],[1280,800],[1080,1920],[5120,2880]]) { const b = C.layoutProblems(w, h); ok('额外尺寸 ' + w + '×' + h, b.length === 0, b); }
+ok('天气只占位', C.weatherPlaceholder('上海').temp === '--°');
+ok('PARAMS key 小写字母开头', Object.keys(C.PARAMS).every(k => /^[a-z]/.test(k)));
+ok('导出文件名', C.exportName(C.RESOLUTIONS[2], 1) === 'desk27-ice-3840x2160.png');
+const pass = R.filter(x => x.pass).length;
+fs.writeFileSync(new URL('./t1_result.json', import.meta.url), JSON.stringify({ at: new Date().toISOString(), pass, total: R.length, results: R }, null, 1));
+console.log('t1:', pass + '/' + R.length); R.filter(x => !x.pass).forEach(x => console.log('FAIL', x.name, JSON.stringify(x.info)));

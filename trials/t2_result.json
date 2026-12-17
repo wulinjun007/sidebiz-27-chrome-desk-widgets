@@ -1,0 +1,134 @@
+{
+ "at": "2026-12-17T03:19:22.779Z",
+ "tag": "实测受限",
+ "note": "schema 校验与回调在 Chromium 无头模式里做；未在 Windows 的 Lively 本体里加载。CPU 数字是本机无头 Chromium 的主线程耗时，不代表用户电脑",
+ "metrics": [
+  {
+   "label": "番茄钟在跑：每秒重画",
+   "seconds": 10,
+   "draws": 10,
+   "taskMs": 27,
+   "scriptMs": 7
+  },
+  {
+   "label": "只显示时钟（不显示秒）：每分钟重画",
+   "seconds": 10,
+   "draws": 1,
+   "taskMs": 3,
+   "scriptMs": 1
+  },
+  {
+   "label": "对照：每帧重画（requestAnimationFrame）",
+   "seconds": 10,
+   "draws": 569,
+   "taskMs": 9975,
+   "scriptMs": 188
+  },
+  {
+   "label": "页面隐藏（模拟被全屏应用盖住）",
+   "seconds": 3,
+   "draws": 0,
+   "taskMs": 0,
+   "scriptMs": 0
+  }
+ ],
+ "pass": 10,
+ "total": 10,
+ "results": [
+  {
+   "name": "LivelyProperties.json 通过 Lively 官方 JSON Schema",
+   "pass": true,
+   "info": null
+  },
+  {
+   "name": "反例：slider 缺 min/max 会被 schema 拒绝（证明校验在起作用）",
+   "pass": true,
+   "info": 21
+  },
+  {
+   "name": "逐个属性回调后参数生效（dropdown 传下标 2 → 品红像素）",
+   "pass": true,
+   "info": {
+    "theme": 2,
+    "clock24": true,
+    "showSeconds": false,
+    "focusMin": 25,
+    "breakMin": 5,
+    "pixelDensity": 40,
+    "city": "上海",
+    "todos": "交付壁纸 4K 版;回复两条咨询;整理 Figma 组件",
+    "countdownLabel": "作品集截止",
+    "countdownDate": "2027-01-15",
+    "accent": "#00b8c8"
+   }
+  },
+  {
+   "name": "改专注时长 → 番茄钟变 50:00",
+   "pass": true,
+   "info": null
+  },
+  {
+   "name": "点击番茄钟区域开始计时",
+   "pass": true,
+   "info": null
+  },
+  {
+   "name": "空闲时 10 秒内最多重画 1 次",
+   "pass": true,
+   "info": {
+    "label": "只显示时钟（不显示秒）：每分钟重画",
+    "seconds": 10,
+    "draws": 1,
+    "taskMs": 3,
+    "scriptMs": 1
+   }
+  },
+  {
+   "name": "番茄钟在跑时约每秒 1 次",
+   "pass": true,
+   "info": {
+    "label": "番茄钟在跑：每秒重画",
+    "seconds": 10,
+    "draws": 10,
+    "taskMs": 27,
+    "scriptMs": 7
+   }
+  },
+  {
+   "name": "逐帧重画的主线程耗时明显高于每秒重画（≥5 倍）",
+   "pass": true,
+   "info": {
+    "raf": {
+     "label": "对照：每帧重画（requestAnimationFrame）",
+     "seconds": 10,
+     "draws": 569,
+     "taskMs": 9975,
+     "scriptMs": 188
+    },
+    "running": {
+     "label": "番茄钟在跑：每秒重画",
+     "seconds": 10,
+     "draws": 10,
+     "taskMs": 27,
+     "scriptMs": 7
+    }
+   }
+  },
+  {
+   "name": "页面隐藏后停止重画",
+   "pass": true,
+   "info": {
+    "label": "页面隐藏（模拟被全屏应用盖住）",
+    "seconds": 3,
+    "draws": 0,
+    "taskMs": 0,
+    "scriptMs": 0
+   }
+  },
+  {
+   "name": "没有页面报错",
+   "pass": true,
+   "info": []
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "at": "2026-12-17T03:18:39.059Z",
+ "tag": "实测受限",
+ "note": "替身 API，未在 iOS Scriptable 内运行",
+ "pass": 7,
+ "total": 7,
+ "results": [
+  {
+   "name": "App 内运行：存番茄钟结束时间并预览",
+   "pass": true,
+   "info": [
+    "addText:面试",
+    "addText:日期格式不对",
+    "addText:番茄 ",
+    "timer",
+    "addText:▪ a",
+    "addText:▪ b",
+    "addText:▪ c",
+    "setWidget",
+    "complete"
+   ]
+  },
+  {
+   "name": "组件内运行：setWidget + complete",
+   "pass": true,
+   "info": [
+    "addText:面试",
+    "addText:日期格式不对",
+    "addText:番茄 ",
+    "timer",
+    "addText:▪ a",
+    "addText:▪ b",
+    "addText:▪ c",
+    "setWidget",
+    "complete"
+   ]
+  },
+  {
+   "name": "非法日期提示",
+   "pass": true,
+   "info": [
+    "addText:面试",
+    "addText:日期格式不对",
+    "addText:番茄 ",
+    "addText:▪ a",
+    "addText:▪ b",
+    "addText:▪ c"
+   ]
+  },
+  {
+   "name": "待办最多 3 条",
+   "pass": true,
+   "info": [
+    "addText:面试",
+    "addText:日期格式不对",
+    "addText:番茄 ",
+    "addText:▪ a",
+    "addText:▪ b",
+    "addText:▪ c"
+   ]
+  },
+  {
+   "name": "番茄钟用系统计时样式",
+   "pass": true,
+   "info": null
+  },
+  {
+   "name": "设置了刷新时间",
+   "pass": true,
+   "info": null
+  },
+  {
+   "name": "daysUntil 当天为 0",
+   "pass": true,
+   "info": null
+  }
+ ]
+}

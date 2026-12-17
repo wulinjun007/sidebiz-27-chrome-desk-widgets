@@ -1,0 +1,213 @@
+{
+ "at": "2026-12-17T03:18:38.792Z",
+ "pass": 36,
+ "total": 36,
+ "results": [
+  {
+   "name": "24 小时制",
+   "pass": true,
+   "info": null
+  },
+  {
+   "name": "12 小时制带秒",
+   "pass": true,
+   "info": null
+  },
+  {
+   "name": "12 小时制下午",
+   "pass": true,
+   "info": null
+  },
+  {
+   "name": "日期",
+   "pass": true,
+   "info": "12月17日 周四"
+  },
+  {
+   "name": "番茄钟初始 25:00",
+   "pass": true,
+   "info": null
+  },
+  {
+   "name": "未开始时 tick 不走",
+   "pass": true,
+   "info": null
+  },
+  {
+   "name": "走 1 分钟 → 24:00",
+   "pass": true,
+   "info": null
+  },
+  {
+   "name": "专注结束进入休息，跨界多出的 1 秒带过去",
+   "pass": true,
+   "info": "04:59"
+  },
+  {
+   "name": "休息结束回到专注",
+   "pass": true,
+   "info": {
+    "phase": "focus",
+    "running": true,
+    "remainingMs": 1499000,
+    "focusMin": 25,
+    "breakMin": 5,
+    "cycles": 1
+   }
+  },
+  {
+   "name": "后台挂起很久后一次补齐多轮",
+   "pass": true,
+   "info": {
+    "phase": "break",
+    "running": true,
+    "remainingMs": 299000,
+    "focusMin": 25,
+    "breakMin": 5,
+    "cycles": 3
+   }
+  },
+  {
+   "name": "跳过",
+   "pass": true,
+   "info": null
+  },
+  {
+   "name": "重置",
+   "pass": true,
+   "info": null
+  },
+  {
+   "name": "进度 0..1",
+   "pass": true,
+   "info": null
+  },
+  {
+   "name": "待办最多 5 条、支持中英文分号和换行",
+   "pass": true,
+   "info": null
+  },
+  {
+   "name": "待办空",
+   "pass": true,
+   "info": null
+  },
+  {
+   "name": "倒计时",
+   "pass": true,
+   "info": 29
+  },
+  {
+   "name": "倒计时当天 0",
+   "pass": true,
+   "info": null
+  },
+  {
+   "name": "倒计时过去为负",
+   "pass": true,
+   "info": null
+  },
+  {
+   "name": "非法日期 null",
+   "pass": true,
+   "info": null
+  },
+  {
+   "name": "参数夹紧",
+   "pass": true,
+   "info": {
+    "theme": 0,
+    "clock24": false,
+    "showSeconds": false,
+    "focusMin": 90,
+    "breakMin": 1,
+    "pixelDensity": 40,
+    "city": "上海",
+    "todos": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+    "countdownLabel": "作品集截止",
+    "countdownDate": "2027-01-15",
+    "accent": "#00b8c8"
+   }
+  },
+  {
+   "name": "刷新：不显示秒且番茄钟停 → 60 秒",
+   "pass": true,
+   "info": null
+  },
+  {
+   "name": "刷新：显示秒 → 1 秒",
+   "pass": true,
+   "info": null
+  },
+  {
+   "name": "刷新：番茄钟在跑 → 1 秒",
+   "pass": true,
+   "info": null
+  },
+  {
+   "name": "布局不出界不重叠 1920×1080",
+   "pass": true,
+   "info": []
+  },
+  {
+   "name": "布局不出界不重叠 2560×1440",
+   "pass": true,
+   "info": []
+  },
+  {
+   "name": "布局不出界不重叠 3840×2160",
+   "pass": true,
+   "info": []
+  },
+  {
+   "name": "布局不出界不重叠 2560×1600",
+   "pass": true,
+   "info": []
+  },
+  {
+   "name": "布局不出界不重叠 3440×1440",
+   "pass": true,
+   "info": []
+  },
+  {
+   "name": "布局不出界不重叠 1179×2556",
+   "pass": true,
+   "info": []
+  },
+  {
+   "name": "额外尺寸 1366×768",
+   "pass": true,
+   "info": []
+  },
+  {
+   "name": "额外尺寸 1280×800",
+   "pass": true,
+   "info": []
+  },
+  {
+   "name": "额外尺寸 1080×1920",
+   "pass": true,
+   "info": []
+  },
+  {
+   "name": "额外尺寸 5120×2880",
+   "pass": true,
+   "info": []
+  },
+  {
+   "name": "天气只占位",
+   "pass": true,
+   "info": null
+  },
+  {
+   "name": "PARAMS key 小写字母开头",
+   "pass": true,
+   "info": null
+  },
+  {
+   "name": "导出文件名",
+   "pass": true,
+   "info": null
+  }
+ ]
+}
