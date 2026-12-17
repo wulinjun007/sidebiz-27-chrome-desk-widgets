@@ -1,2 +1,6 @@
 trials/node_modules/
 __pycache__/
+
+# local test output
+screenshots/
+trials/out/t5-hti.png

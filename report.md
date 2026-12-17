@@ -3,7 +3,7 @@
 在线页面：https://wulinjun007.github.io/sidebiz-27-chrome-desk-widgets/
 仓库：https://github.com/wulinjun007/sidebiz-27-chrome-desk-widgets
 
-> 全部图形由代码绘制，无 IP；价格与阈值为建议值，判断标推断；时间为上海时间。AI 生成图 3 张，页面上均标注。
+> 全部图形与页面媒体图由代码绘制（lib/desk-core.js 真实 Canvas 渲染，trials/render_media.mjs 生成），无第三方 IP；价格与阈值为建议值，判断标推断；时间为上海时间。页面已不使用 AI 生成图。
 
 ## 01 专家 4 问
 
@@ -23,7 +23,7 @@
 
 默认每分钟重画一次；开着秒或番茄钟在跑时每秒一次；页面被盖住就停。不用每帧重画。
 
-证据：t2 在本机无头 Chromium 里对比：每帧重画 10 秒主线程耗时 9984 ms，每秒重画 34 ms，每分钟模式 10 秒内 1 ms。这是本机数字，不代表用户电脑。
+证据：t2 在本机无头 Chromium 里对比：每帧重画 10 秒主线程耗时 9975 ms，每秒重画 27 ms，每分钟模式 10 秒内 3 ms。这是本机数字，不代表用户电脑。
 
 **Q4 2.62 元的中位价下，凭什么卖到 19.9 元？**
 
@@ -224,10 +224,12 @@ cd trials && node t3_uebersicht.mjs   # 本机已跑的替代验证
 
 ## 05 网站与模板
 
+- 版式：暗色 Apple Keynote × appleslides.com bento；系统字体、真实 Canvas 渲染图、按需动效（尊重 prefers-reduced-motion）
 - 预览器：首页 #tool（lib/desk-core.js + app.js）
 - 模板：templates/web-widget、templates/uebersicht、templates/scriptable
-- AI 生成图：media/hero-ai.jpg、media/desk-ai.jpg、media/texture-ai.jpg（页面用压缩版，均标注）
-- 生成：python3 _gen_site.py
+- 媒体图：media/*.jpg 全部由 lib/desk-core.js 经 trials/render_media.mjs 渲染生成；页面已移除 AI 生成图
+- 包装参考：appleslides.com、Apple HIG、shadcn-ui/ui、radix-ui/primitives、primer/css、motiondivision/motion、ionic-team/ionic-framework、alexpate/awesome-design-systems 等（仅规范参考，未引入依赖、未复制代码）
+- 生成：python3 _gen_site.py（样式 styles.css，动效 site.js，数据 _content.py / _repos.py）
 
 ## 06 100 倍放大
 
@@ -330,5 +332,4 @@ cd trials && node t3_uebersicht.mjs   # 本机已跑的替代验证
 
 - 在 Windows 装 Lively 试一次网页组件；在 Mac 试 Übersicht（我这边都受限）
 - 主题图形与套装的授权条款（代码是 MIT）
-- AI 生成图是否可以用在商品页（目前只做氛围示意）
 - 是否发布、价格是否采用建议值

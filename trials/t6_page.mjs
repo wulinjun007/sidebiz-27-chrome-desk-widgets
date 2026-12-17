@@ -48,7 +48,7 @@ ok('隐藏的空下载链接在生成前不可见', true);
 for (const p of ['templates/web-widget/index.html', 'templates/uebersicht/desk27-pomodoro.jsx', 'templates/scriptable/desk27-countdown.js', 'report.md', 'diagrams/flow-3branch.svg', 'diagrams/repo-01.svg']) {
   const r = await pg.request.get(BASE + p); ok('文件可访问 ' + p, r.status() === 200, r.status());
 }
-ok('页面上标了 AI 生成（3 处）', await pg.locator('.ai').count() === 3);
+ok('页面图片全部是本地真实 Canvas 渲染图（media/，无 AI 标注）', await pg.locator('img[src^="media/"]').count() >= 10 && await pg.locator('.ai').count() === 0);
 ok('#verify 是最后一节', await pg.evaluate(() => { const s = [...document.querySelectorAll('main > section')]; return s[s.length - 1].id === 'verify'; }));
 // axe
 await pg.reload(); await pg.waitForTimeout(500);
